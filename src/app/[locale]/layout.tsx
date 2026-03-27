@@ -3,9 +3,7 @@
 import TMSideBarMenu from "@/customComponents/TMSideBarMenu/TMSideBarMenu";
 import SplashCursor from '@/lib/styles/SplashCursor/SplashCursor'
 import TMInfoSideBar from "@/customComponents/TMInfoSideBar";
-import { SpeedInsights } from "@vercel/speed-insights/next";
 import { routing, usePathname } from "@/i18n/routing";
-import { Analytics } from "@vercel/analytics/react";
 import { NextIntlClientProvider } from "next-intl";
 import RootLayoutClient from "./RootLayoutClient";
 import { notFound } from "next/navigation";
@@ -73,8 +71,6 @@ const RootLayout = ({
                 >
                   <AuthenticatedLayout />
                   <Toaster position="top-center" />
-                  <Analytics />
-                  <SpeedInsights />
                 </div>
               </div>
 
